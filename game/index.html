@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EMBERFALL — hold the lantern-line through the ash night</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <div id="hud">
+    <div id="hud-left">
+      <div class="bar-row"><span class="bar-label">HEALTH</span><div class="bar"><div id="health-fill" class="fill health"></div></div><span id="health-num" class="bar-num">100</span></div>
+      <div class="bar-row"><span class="bar-label">HUNGER</span><div class="bar"><div id="hunger-fill" class="fill hunger"></div></div><span id="hunger-num" class="bar-num">100</span></div>
+      <div id="clock">DAY 1 &middot; MORNING</div>
+    </div>
+    <div id="hud-right">
+      <div id="inventory">
+        <div class="slot" id="slot-wood"><span class="slot-icon">&#127795;</span><span class="slot-name">EMBERWOOD</span><span class="slot-count" id="count-wood">0</span></div>
+        <div class="slot" id="slot-stone"><span class="slot-icon">&#9670;</span><span class="slot-name">STONE</span><span class="slot-count" id="count-stone">0</span></div>
+        <div class="slot" id="slot-torch"><span class="slot-icon">&#128293;</span><span class="slot-name">TORCH</span><span class="slot-count" id="count-torch">1</span></div>
+        <div class="slot" id="slot-food"><span class="slot-icon">&#127819;</span><span class="slot-name">FOOD</span><span class="slot-count" id="count-food">0</span></div>
+      </div>
+      <div id="score">NIGHTS SURVIVED 0 &middot; SCORE 0</div>
+    </div>
+  </div>
+  <div id="banner"></div>
+  <div id="actions">
+    <button id="btn-lantern">🕯 BUILD LANTERN <b>E</b> · 2 wood + 1 stone</button>
+    <button id="btn-wall">🧱 BUILD WALL <b>R</b> · 2 stone</button>
+    <button id="btn-eat">🍇 EAT FOOD <b>F</b> · +30 hunger</button>
+    <button id="btn-chop">🪓 CHOP / GATHER <b>SPACE</b></button>
+  </div>
+  <div id="hint">WASD / arrows to move &middot; click a tree, rock or berry bush to gather &middot; build your lantern-line before dusk</div>
+  <div id="title-screen">
+    <h1>EMBERFALL</h1>
+    <p class="tagline">hold the lantern-line through the ash night</p>
+    <p class="lore">The Ashen Vale burns low. By day, gather emberwood and stone.
+    Before dusk, raise a line of lanterns — at night the cinder-wolves come,
+    and only the ground inside the light is safe. Hold the line. Survive 5 nights.</p>
+    <button id="btn-start">ENTER THE VALE</button>
+    <p class="controls">WASD / arrows — move &nbsp;·&nbsp; click — chop / gather &nbsp;·&nbsp; E — lantern &nbsp;·&nbsp; R — wall &nbsp;·&nbsp; F — eat</p>
+  </div>
+  <div id="end-screen">
+    <h1 id="end-title">THE VALE CLAIMS YOU</h1>
+    <p id="end-sub"></p>
+    <button id="btn-again">TRY AGAIN</button>
+  </div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
